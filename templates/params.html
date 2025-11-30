@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Параметри</title>
+</head>
+<body>
+
+<h2>Параметри</h2>
+
+{% if message %}
+<p style="color: red;">{{ message }}</p>
+{% endif %}
+
+<table border="1" cellpadding="6" style="border-collapse: collapse;">
+    <tr>
+        <th>Ключ</th>
+        <th>Значення</th>
+    </tr>
+
+    {% for key, value in data.items() %}
+    <tr>
+        <td>{{ key }}</td>
+        <td>{{ value }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+</body>
+</html>
